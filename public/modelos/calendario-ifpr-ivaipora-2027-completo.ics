@@ -1,0 +1,2030 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Portal Conecta IFPR//Calendario 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IFPR Ivaiporã 2027 - Completo
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:cal2027-tg-0101-confraternizacao-universal@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CONFRATERNIZAÇÃO UNIVERSAL
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0101-ferias-escolares@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270203
+SUMMARY:FÉRIAS ESCOLARES
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0104-ferias-docentes-28-dias@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270201
+SUMMARY:FÉRIAS DOCENTES — 28 DIAS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0125-rematricula-dos-estudantes-1-semestre-graduacao@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270202
+SUMMARY:REMATRÍCULA DOS ESTUDANTES — 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0201-formacao-pedagogica-12h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270203
+SUMMARY:FORMAÇÃO PEDAGÓGICA (12H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0201-rematricula-dos-estudantes-1-semestre-tecnico-subsequen
+ te@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:REMATRÍCULA DOS ESTUDANTES — 1º SEMESTRE — TÉCNICO SUBSEQUE
+ NTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0201-prazo-de-entrega-do-plano-de-ensino-do-1-semestre-gradu
+ acao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270219
+SUMMARY:PRAZO DE ENTREGA DO PLANO DE ENSINO DO 1º SEMESTRE — GRADUAÇÃ
+ O
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0201-prazo-de-cancelamento-de-matricula-em-componente-1-seme
+ stre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270220
+SUMMARY:PRAZO DE CANCELAMENTO DE MATRÍCULA EM COMPONENTE — 1º SEMESTRE
+  — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0201-prazo-de-trancamento-de-curso-e-cancelamento-de-matricu
+ la-em-componente-1-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270220
+SUMMARY:PRAZO DE TRANCAMENTO DE CURSO E CANCELAMENTO DE MATRÍCULA EM COMP
+ ONENTE — 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0201-prazo-de-entrega-do-pit-1-semestre-graduacao@portal-con
+ ecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:PRAZO DE ENTREGA DO PIT — 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0201-prazo-de-cancelamento-de-matricula-em-componente-1-seme
+ stre-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270304
+SUMMARY:PRAZO DE CANCELAMENTO DE MATRÍCULA EM COMPONENTE — 1º SEMESTRE
+  — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0201-prazo-de-trancamento-de-curso-e-cancelamento-de-matricu
+ la-em-componente-1-semestre-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270304
+SUMMARY:PRAZO DE TRANCAMENTO DE CURSO E CANCELAMENTO DE MATRÍCULA EM COMP
+ ONENTE — 1º SEMESTRE — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0202-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0203-inicio-1-semestre@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:INÍCIO — 1º SEMESTRE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0203-inicio-1-etapa-de-avaliacao-graduacao-semestral@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:INÍCIO — 1ª ETAPA DE AVALIAÇÃO — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0203-inicio-1-etapa-de-avaliacao-tecnico-integrado@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:INÍCIO — 1ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0203-inicio-1-etapa-de-avaliacao-tecnico-subsequente@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:INÍCIO — 1ª ETAPA DE AVALIAÇÃO — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0208-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0209-carnaval-recesso-academico-e-administrativo@portal-con
+ ecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:CARNAVAL — RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0210-quarta-feira-de-cinzas-recesso-academico-e-administrat
+ ivo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:QUARTA-FEIRA DE CINZAS — RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0211-ajuste-de-matriculas-dos-veteranos-1-semestre-graduacao
+ @portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270220
+SUMMARY:AJUSTE DE MATRÍCULAS DOS VETERANOS — 1º SEMESTRE — GRADUAÇ
+ ÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0211-ajuste-de-matriculas-dos-veteranos-1-semestre-tecnico-s
+ ubsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270220
+SUMMARY:AJUSTE DE MATRÍCULAS DOS VETERANOS — 1º SEMESTRE — TÉCNICO 
+ SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0211-aproveitamento-de-estudos-certificacao-de-conhecimentos
+ -e-equivalencia-de-estagio-1-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270220
+SUMMARY:APROVEITAMENTO DE ESTUDOS\, CERTIFICAÇÃO DE CONHECIMENTOS E EQUI
+ VALÊNCIA DE ESTÁGIO — 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0217-reuniao-com-familiares-responsaveis-e-comunidade-cursos
+ -tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:REUNIÃO COM FAMILIARES\, RESPONSÁVEIS E COMUNIDADE — CURSOS T
+ ÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0218-prazo-de-entrega-do-plano-de-ensino-1-semestre-cursos-t
+ ecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:PRAZO DE ENTREGA DO PLANO DE ENSINO — 1º SEMESTRE — CURSOS T
+ ÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0301-aproveitamento-de-estudos-certificacao-de-conhecimentos
+ -e-equivalencia-de-estagio-1-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:APROVEITAMENTO DE ESTUDOS\, CERTIFICAÇÃO DE CONHECIMENTOS E EQUI
+ VALÊNCIA DE ESTÁGIO — 1º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0303-prazo-de-entrega-do-pit-1-semestre-cursos-tecnicos@port
+ al-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:PRAZO DE ENTREGA DO PIT — 1º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0306-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0308-semana-de-valorizacao-de-mulheres-que-fizeram-historia
+ @portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:SEMANA DE VALORIZAÇÃO DE MULHERES QUE FIZERAM HISTÓRIA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0324-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0326-paixao-de-cristo-impedimento-previsto-no-calendario-if
+ pr@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:PAIXÃO DE CRISTO — IMPEDIMENTO PREVISTO NO CALENDÁRIO IFPR
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0408-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0410-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0414-dia-nacional-da-luta-pela-educacao-inclusiva@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:DIA NACIONAL DA LUTA PELA EDUCAÇÃO INCLUSIVA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0419-termino-1-etapa-de-avaliacao-tecnico-integrado@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:TÉRMINO — 1ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0420-inicio-2-etapa-de-avaliacao-tecnico-integrado@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:INÍCIO — 2ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0421-tiradentes@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:TIRADENTES
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0426-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-1-etapa-bimestral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 1ª ETAPA — BIMESTRAL — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0429-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0501-dia-do-trabalho@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:DIA DO TRABALHO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0503-conselho-de-classe-coletivo-pedagogico-da-1-etapa-bimes
+ tral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:CONSELHO DE CLASSE/COLETIVO PEDAGÓGICO DA 1ª ETAPA — BIMESTRAL
+  — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0503-semana-da-etica-e-da-cidadania@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:SEMANA DA ÉTICA E DA CIDADANIA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0515-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0518-semana-da-fisica-e-encontro-de-egressos-de-licenciatura
+ -em-fisica@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:SEMANA DA FÍSICA E ENCONTRO DE EGRESSOS DE LICENCIATURA EM FÍSIC
+ A
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: Física (graduação).
+CATEGORIES:Evento específico de curso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0519-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0519-reuniao-com-familiares-responsaveis-e-comunidade-cursos
+ -tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:REUNIÃO COM FAMILIARES\, RESPONSÁVEIS E COMUNIDADE — CURSOS T
+ ÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0522-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0525-iv-semeagro-e-iii-encontro-de-egressos-de-engenharia-ag
+ ronomica@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:IV SEMEAGRO E III ENCONTRO DE EGRESSOS DE ENGENHARIA AGRONÔMICA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: Engenharia Agronômica
+  (graduação).
+CATEGORIES:Evento específico de curso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0527-corpus-christi-recesso-academico-e-administrativo@port
+ al-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:CORPUS CHRISTI — RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0528-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0530-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0531-prazo-para-informar-cursos-e-vagas-a-proens@portal-con
+ ecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:PRAZO PARA INFORMAR CURSOS E VAGAS À PROENS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0605-dia-mundial-do-meio-ambiente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:DIA MUNDIAL DO MEIO AMBIENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0607-publicacao-dos-editais-de-transferencia-interna-e-exter
+ na-reingresso-e-portadores-de-diploma-antes-do-inicio-do-2-semestre-gradu
+ acao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270618
+SUMMARY:PUBLICAÇÃO DOS EDITAIS DE TRANSFERÊNCIA INTERNA E EXTERNA\, REI
+ NGRESSO E PORTADORES DE DIPLOMA — ANTES DO INÍCIO DO 2º SEMESTRE — 
+ GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0609-dia-nacional-de-imunizacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:DIA NACIONAL DE IMUNIZAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0612-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0615-prazo-de-referencia-dos-editais-do-processo-seletivo-2
+ 028@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:PRAZO DE REFERÊNCIA DOS EDITAIS DO PROCESSO SELETIVO 2028
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0617-publicacao-dos-editais-de-transferencia-interna-e-exter
+ na-reingresso-e-portadores-de-diploma-2-semestre-cursos-tecnicos@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:PUBLICAÇÃO DOS EDITAIS DE TRANSFERÊNCIA INTERNA E EXTERNA\, REI
+ NGRESSO E PORTADORES DE DIPLOMA — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0618-prazo-de-lancamento-do-resultado-final-rendimento-e-fre
+ quencia-do-1-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:PRAZO DE LANÇAMENTO DO RESULTADO FINAL (RENDIMENTO E FREQUÊNCIA)
+  DO 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0618-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-1-etapa-graduacao-semestral@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 1ª ETAPA — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0618-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-1-etapa-semestral-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 1ª ETAPA — SEMESTRAL — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0618-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-2-etapa-bimestral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 2ª ETAPA — BIMESTRAL — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0618-prazo-para-estudantes-solicitarem-revisao-de-resultado
+ s-finais-1-semestre@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270625
+SUMMARY:PRAZO PARA ESTUDANTES SOLICITAREM REVISÃO DE RESULTADOS FINAIS 
+ — 1º SEMESTRE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0622-prazo-de-lancamento-do-resultado-final-rendimento-e-fre
+ quencia-1-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:PRAZO DE LANÇAMENTO DO RESULTADO FINAL (RENDIMENTO E FREQUÊNCIA)
+  — 1º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0623-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0624-termino-1-etapa-de-avaliacao-graduacao-semestral@portal
+ -conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:TÉRMINO — 1ª ETAPA DE AVALIAÇÃO — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0624-termino-1-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:TÉRMINO — 1º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0628-reuniao-pedagogica-apos-os-resultados-parciais-da-1-eta
+ pa-graduacao-semestral@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:REUNIÃO PEDAGÓGICA APÓS OS RESULTADOS PARCIAIS DA 1ª ETAPA —
+  GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0628-conselho-de-classe-coletivo-pedagogico-da-2-etapa-bimes
+ tral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:CONSELHO DE CLASSE/COLETIVO PEDAGÓGICO DA 2ª ETAPA — BIMESTRAL
+  — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0630-prazo-de-fechamento-e-entrega-dos-diarios-de-classe-do-
+ 1-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:PRAZO DE FECHAMENTO E ENTREGA DOS DIÁRIOS DE CLASSE DO 1º SEMEST
+ RE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0701-prazo-de-fechamento-e-entrega-dos-diarios-de-classe-1-s
+ emestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:PRAZO DE FECHAMENTO E ENTREGA DOS DIÁRIOS DE CLASSE — 1º SEMES
+ TRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0701-reuniao-pedagogica-apos-os-resultados-parciais-da-1-eta
+ pa-semestral-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:REUNIÃO PEDAGÓGICA APÓS OS RESULTADOS PARCIAIS DA 1ª ETAPA —
+  SEMESTRAL — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0701-termino-1-etapa-de-avaliacao-tecnico-subsequente@portal
+ -conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:TÉRMINO — 1ª ETAPA DE AVALIAÇÃO — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0701-termino-1-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:TÉRMINO — 1º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0701-termino-2-etapa-de-avaliacao-tecnico-integrado@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:TÉRMINO — 2ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0702-ferias-docentes-15-dias@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270717
+SUMMARY:FÉRIAS DOCENTES — 15 DIAS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0702-ferias-escolares@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270719
+SUMMARY:FÉRIAS ESCOLARES
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0706-lei-brasileira-de-inclusao-da-pessoa-com-deficiencia@p
+ ortal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:LEI BRASILEIRA DE INCLUSÃO DA PESSOA COM DEFICIÊNCIA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0712-rematricula-dos-estudantes-2-semestre-graduacao@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:REMATRÍCULA DOS ESTUDANTES — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0716-prazo-de-cancelamento-de-matricula-em-componente-2-seme
+ stre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270730
+SUMMARY:PRAZO DE CANCELAMENTO DE MATRÍCULA EM COMPONENTE — 2º SEMESTRE
+  — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0716-prazo-de-trancamento-de-curso-e-cancelamento-de-matricu
+ la-em-componente-2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270730
+SUMMARY:PRAZO DE TRANCAMENTO DE CURSO E CANCELAMENTO DE MATRÍCULA EM COMP
+ ONENTE — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0716-prazo-de-entrega-do-pit-2-semestre-graduacao@portal-con
+ ecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270801
+SUMMARY:PRAZO DE ENTREGA DO PIT — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0716-prazo-de-entrega-do-plano-de-ensino-do-2-semestre-gradu
+ acao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270801
+SUMMARY:PRAZO DE ENTREGA DO PLANO DE ENSINO DO 2º SEMESTRE — GRADUAÇÃ
+ O
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0719-inicio-2-semestre@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:INÍCIO — 2º SEMESTRE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0719-inicio-2-etapa-de-avaliacao-graduacao-semestral@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:INÍCIO — 2ª ETAPA DE AVALIAÇÃO — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0719-inicio-2-etapa-de-avaliacao-tecnico-subsequente@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:INÍCIO — 2ª ETAPA DE AVALIAÇÃO — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0719-inicio-3-etapa-de-avaliacao-tecnico-integrado@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:INÍCIO — 3ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0719-rematricula-dos-estudantes-2-semestre-cursos-tecnicos@p
+ ortal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270724
+SUMMARY:REMATRÍCULA DOS ESTUDANTES — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0720-evento-sobre-a-tematica-de-estagios-cursos-tecnicos@por
+ tal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:EVENTO SOBRE A TEMÁTICA DE ESTÁGIOS — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0720-dialogos-de-estagios-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270722
+SUMMARY:DIÁLOGOS DE ESTÁGIOS — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0720-ajuste-de-matriculas-dos-veteranos-2-semestre-graduacao
+ @portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270730
+SUMMARY:AJUSTE DE MATRÍCULAS DOS VETERANOS — 2º SEMESTRE — GRADUAÇ
+ ÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0720-aproveitamento-de-estudos-certificacao-de-conhecimentos
+ -e-equivalencia-de-estagio-2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270730
+SUMMARY:APROVEITAMENTO DE ESTUDOS\, CERTIFICAÇÃO DE CONHECIMENTOS E EQUI
+ VALÊNCIA DE ESTÁGIO — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0726-ajuste-de-matriculas-dos-veteranos-2-semestre-tecnico-s
+ ubsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:AJUSTE DE MATRÍCULAS DOS VETERANOS — 2º SEMESTRE — TÉCNICO 
+ SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0728-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0731-prazo-de-entrega-do-plano-de-ensino-2-semestre-cursos-t
+ ecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:PRAZO DE ENTREGA DO PLANO DE ENSINO — 2º SEMESTRE — CURSOS T
+ ÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0731-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0805-aproveitamento-de-estudos-certificacao-de-conhecimentos
+ -e-equivalencia-de-estagio-2-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:APROVEITAMENTO DE ESTUDOS\, CERTIFICAÇÃO DE CONHECIMENTOS E EQUI
+ VALÊNCIA DE ESTÁGIO — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0806-dia-nacional-dos-profissionais-da-educacao@portal-cone
+ cta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:DIA NACIONAL DOS PROFISSIONAIS DA EDUCAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0806-feriado-municipal-padroeiro-de-ivaipora@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:FERIADO MUNICIPAL - PADROEIRO DE IVAIPORÃ
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0810-mostra-de-cursos-do-campus@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270812
+SUMMARY:MOSTRA DE CURSOS DO CAMPUS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0811-dia-do-estudante@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:DIA DO ESTUDANTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0811-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0815-prazo-de-entrega-do-rit-1-semestre@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:PRAZO DE ENTREGA DO RIT — 1º SEMESTRE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0816-prazo-de-entrega-do-pit-2-semestre-cursos-tecnicos@port
+ al-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:PRAZO DE ENTREGA DO PIT — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0818-prazo-de-cancelamento-de-matricula-em-componente-2-seme
+ stre-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:PRAZO DE CANCELAMENTO DE MATRÍCULA EM COMPONENTE — 2º SEMESTRE
+  — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0818-prazo-de-trancamento-de-curso-e-cancelamento-de-matricu
+ la-em-componente-2-semestre-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:PRAZO DE TRANCAMENTO DE CURSO E CANCELAMENTO DE MATRÍCULA EM COMP
+ ONENTE — 2º SEMESTRE — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0821-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0825-fase-local-da-olimpiada-brasileira-de-robotica@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:FASE LOCAL DA OLIMPÍADA BRASILEIRA DE ROBÓTICA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0904-sabado-letivo-em-alusao-ao-desfile-civico-de-7-de-sete
+ mbro@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:SÁBADO LETIVO — EM ALUSÃO AO DESFILE CÍVICO DE 7 DE SETEMBRO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0906-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0907-independencia-do-brasil@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:INDEPENDÊNCIA DO BRASIL
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0908-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0910-encontro-de-egressos-de-sistemas-de-informacao@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:ENCONTRO DE EGRESSOS DE SISTEMAS DE INFORMAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: Sistemas de Informaç
+ ão (graduação).
+CATEGORIES:Evento específico de curso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0913-semana-de-sistemas-de-informacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+SUMMARY:SEMANA DE SISTEMAS DE INFORMAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: Sistemas de Informaç
+ ão (graduação).
+CATEGORIES:Evento específico de curso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-0918-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-0922-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0927-termino-3-etapa-de-avaliacao-tecnico-integrado@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:TÉRMINO — 3ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-0928-inicio-4-etapa-de-avaliacao-tecnico-integrado@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:INÍCIO — 4ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1001-mes-nacional-da-ciencia-tecnologia-e-inovacoes@portal-
+ conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:MÊS NACIONAL DA CIÊNCIA\, TECNOLOGIA E INOVAÇÕES
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1005-eventos-de-ensino-pesquisa-extensao-e-inovacao-do-campu
+ s-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:EVENTOS DE ENSINO\, PESQUISA\, EXTENSÃO E INOVAÇÃO DO CAMPUS 
+ — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1005-mostra-de-arte-e-cultura-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:MOSTRA DE ARTE E CULTURA — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1005-semana-cultural-interescolar-cursos-tecnicos@portal-con
+ ecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:SEMANA CULTURAL INTERESCOLAR — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1005-vii-fecipe-e-x-iftech-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:VII FECIPE E X IFTECH — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1007-encontro-dos-egressos-cursos-tecnicos@portal-conecta-if
+ pr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:ENCONTRO DOS EGRESSOS — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Evento específico de curso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1009-sabado-letivo-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:SÁBADO LETIVO — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1011-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1012-nossa-senhora-aparecida@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:NOSSA SENHORA APARECIDA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1013-ferias-docentes-2-dias@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:FÉRIAS DOCENTES — 2 DIAS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1013-recesso-academico@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:RECESSO ACADÊMICO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1014-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-3-etapa-bimestral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 3ª ETAPA — BIMESTRAL — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1015-dia-do-professor-feriado-escolar@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:DIA DO PROFESSOR — FERIADO ESCOLAR
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1020-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1023-sabado-letivo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:SÁBADO LETIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1023-semana-nacional-do-livro-e-da-biblioteca@portal-conect
+ a-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271030
+SUMMARY:SEMANA NACIONAL DO LIVRO E DA BIBLIOTECA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1025-conselho-de-classe-coletivo-pedagogico-da-3-etapa-bimes
+ tral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:CONSELHO DE CLASSE/COLETIVO PEDAGÓGICO DA 3ª ETAPA — BIMESTRAL
+  — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1028-dia-do-servidor-publico-recesso-academico-e-administra
+ tivo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:DIA DO SERVIDOR PÚBLICO — RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1029-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1101-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1102-finados@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:FINADOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1103-reuniao-com-familiares-responsaveis-e-comunidade-cursos
+ -tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:REUNIÃO COM FAMILIARES\, RESPONSÁVEIS E COMUNIDADE — CURSOS T
+ ÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1106-sabado-letivo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:SÁBADO LETIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1110-publicacao-dos-editais-de-transferencia-interna-e-exte
+ rna-reingresso-e-portadores-de-diploma-1-semestre-2028@portal-conecta-ifp
+ r
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:PUBLICAÇÃO DOS EDITAIS DE TRANSFERÊNCIA INTERNA E EXTERNA\, REI
+ NGRESSO E PORTADORES DE DIPLOMA — 1º SEMESTRE 2028
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1113-sabado-letivo-em-alusao-a-expovale-cursos-tecnicos@port
+ al-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:SÁBADO LETIVO — EM ALUSÃO À EXPOVALE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1115-proclamacao-da-republica@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:PROCLAMAÇÃO DA REPÚBLICA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1119-aniversario-do-municipio-feriado-municipal@portal-cone
+ cta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:ANIVERSÁRIO DO MUNICÍPIO - FERIADO MUNICIPAL
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1120-dia-nacional-de-zumbi-e-da-consciencia-negra@portal-co
+ necta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:DIA NACIONAL DE ZUMBI E DA CONSCIÊNCIA NEGRA
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1124-formacao-pedagogica-4h@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:FORMAÇÃO PEDAGÓGICA (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1214-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-2-etapa-graduacao-semestral@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 2ª ETAPA — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1214-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-2-etapa-semestral-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 2ª ETAPA — SEMESTRAL — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1214-prazo-de-lancamento-dos-resultados-rendimento-e-frequen
+ cia-da-4-etapa-bimestral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:PRAZO DE LANÇAMENTO DOS RESULTADOS (RENDIMENTO E FREQUÊNCIA) DA 
+ 4ª ETAPA — BIMESTRAL — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1214-termino-2-etapa-de-avaliacao-graduacao-semestral@portal
+ -conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:TÉRMINO — 2ª ETAPA DE AVALIAÇÃO — GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1214-termino-2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:TÉRMINO — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1214-prazo-de-lancamento-do-resultado-final-rendimento-e-fre
+ quencia-2-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:PRAZO DE LANÇAMENTO DO RESULTADO FINAL (RENDIMENTO E FREQUÊNCIA)
+  — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1214-prazo-para-estudantes-solicitarem-revisao-de-resultados
+ -finais-2-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271221
+SUMMARY:PRAZO PARA ESTUDANTES SOLICITAREM REVISÃO DE RESULTADOS FINAIS 
+ — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1215-prazo-para-estudantes-solicitarem-revisao-de-resultados
+ -finais-2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271221
+SUMMARY:PRAZO PARA ESTUDANTES SOLICITAREM REVISÃO DE RESULTADOS FINAIS 
+ — 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1217-prazo-de-lancamento-do-resultado-final-rendimento-e-fre
+ quencia-do-2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:PRAZO DE LANÇAMENTO DO RESULTADO FINAL (RENDIMENTO E FREQUÊNCIA)
+  DO 2º SEMESTRE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1217-termino-2-etapa-de-avaliacao-tecnico-subsequente@portal
+ -conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:TÉRMINO — 2ª ETAPA DE AVALIAÇÃO — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1217-termino-2-semestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:TÉRMINO — 2º SEMESTRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1217-termino-4-etapa-de-avaliacao-tecnico-integrado@portal-c
+ onecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:TÉRMINO — 4ª ETAPA DE AVALIAÇÃO — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Atividade acadêmica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1220-inicio-das-ferias-escolares@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:INÍCIO DAS FÉRIAS ESCOLARES
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1220-conselho-de-classe-coletivo-pedagogico-da-4-etapa-bimes
+ tral-tecnico-integrado@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271223
+SUMMARY:CONSELHO DE CLASSE/COLETIVO PEDAGÓGICO DA 4ª ETAPA — BIMESTRAL
+  — TÉCNICO INTEGRADO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos integ
+ rados.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1220-prazo-de-fechamento-e-entrega-dos-diarios-de-classe-do-
+ 2-semestre-graduacao@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271224
+SUMMARY:PRAZO DE FECHAMENTO E ENTREGA DOS DIÁRIOS DE CLASSE DO 2º SEMEST
+ RE — GRADUAÇÃO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-g-1220-reuniao-pedagogica-apos-os-resultados-parciais-da-2-eta
+ pa-graduacao-semestral@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271224
+SUMMARY:REUNIÃO PEDAGÓGICA APÓS OS RESULTADOS PARCIAIS DA 2ª ETAPA —
+  GRADUAÇÃO (SEMESTRAL)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos de graduação.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1221-planejamento-replanejamento-coletivo-4h@portal-conecta
+ -ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:PLANEJAMENTO/REPLANEJAMENTO COLETIVO (4H)
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1221-reuniao-pedagogica-apos-os-resultados-parciais-da-2-eta
+ pa-semestral-tecnico-subsequente@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:REUNIÃO PEDAGÓGICA APÓS OS RESULTADOS PARCIAIS DA 2ª ETAPA —
+  SEMESTRAL — TÉCNICO SUBSEQUENTE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos subse
+ quentes.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1223-conselho-de-classe-coletivo-pedagogico-extraordinario-
+ para-revisao-dos-resultados-finais@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:CONSELHO DE CLASSE/COLETIVO PEDAGÓGICO EXTRAORDINÁRIO PARA REVIS
+ ÃO DOS RESULTADOS FINAIS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Gestão pedagógica / docente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-t-1223-prazo-de-fechamento-e-entrega-dos-diarios-de-classe-2-s
+ emestre-cursos-tecnicos@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:PRAZO DE FECHAMENTO E ENTREGA DOS DIÁRIOS DE CLASSE — 2º SEMES
+ TRE — CURSOS TÉCNICOS
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: cursos técnicos (inte
+ grado e subsequente).
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1224-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1225-natal@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:NATAL
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1229-criacao-do-ifpr-e-da-rede-federal-de-ept@portal-conect
+ a-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:CRIAÇÃO DO IFPR E DA REDE FEDERAL DE EPT
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Data comemorativa / institucional
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1231-prazo-de-entrega-do-rit-2-semestre@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:PRAZO DE ENTREGA DO RIT — 2º SEMESTRE
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Prazo / edital / burocracia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cal2027-tg-1231-recesso-academico-e-administrativo@portal-conecta-ifpr
+DTSTAMP:20261215T191423Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:RECESSO ACADÊMICO E ADMINISTRATIVO
+DESCRIPTION:Calendário Acadêmico 2027. Vale para: todos os cursos do cam
+ pus.
+CATEGORIES:Feriado / recesso / férias
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
