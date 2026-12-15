@@ -8,6 +8,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { getStatusLabel, formatDateShort } from '@/lib/utils';
 import { ConfirmDialog } from '@/components/ui/confirm-dialog';
 import { useMensagemErro } from '@/lib/use-mensagem-erro';
+import { chaveDoDiaBrasil } from '@/lib/datas';
 
 type Evento = Awaited<ReturnType<typeof listEventos>>[number];
 
@@ -48,7 +49,7 @@ export default function AdminAgendaPage() {
     setEditing(ev);
     setForm({
       titulo: ev.titulo,
-      data: ev.data.toISOString().split('T')[0],
+      data: chaveDoDiaBrasil(ev.data),
       tipo: ev.tipo,
       descricao: ev.descricao ?? '',
       dataFim: ev.dataFim ? ev.dataFim.toISOString().split('T')[0] : '',

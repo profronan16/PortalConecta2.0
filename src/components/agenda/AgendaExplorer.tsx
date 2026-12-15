@@ -11,6 +11,7 @@ import { MascoteInterativa } from '@/components/ifizinha/MascoteInterativa';
 import {
   alternarAcompanhamentoEvento, definirSeguirCalendarioInteiro, listarAcompanhamento, seguirEventos,
 } from '@/actions/agenda';
+import { anosDosEventos, chaveDoMes, intervaloDoPeriodo, noIntervalo, type Periodo } from '@/lib/agenda-periodo';
 
 /**
  * Agenda pública: filtros e acompanhamento.
@@ -20,7 +21,7 @@ import {
  * calendário é pequena e já vem do servidor, então filtrar aqui é instantâneo).
  *
  * Filtros: tipo, categoria, público-alvo, "interessa a alunos/professores",
- * período, busca por texto e "só o que eu acompanho".
+ * período (próximos 60 dias, este mês, um ano ou tudo), busca por texto e "só o que eu acompanho".
  *
  * Acompanhar tem três caminhos: o sino de cada evento, "acompanhar os N deste
  * filtro" (em massa) e "acompanhar o calendário inteiro" (inclusive o que for
@@ -71,7 +72,6 @@ export const TIPO_INFO: Record<string, { label: string; color: string; bg: strin
 const MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
 const MESES_CURTOS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 
-type Periodo = 'proximos' | 'mes' | 'ano' | 'tudo';
 type Interesse = 'todos' | 'alunos' | 'professores';
 
 const soData = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00Z`);
@@ -135,6 +135,14 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
     [eventos],
   );
 
+  const anos = useMemo(() => anosDosEventos(eventos), [eventos]);
+  const periodos: { valor: Periodo; rotulo: string }[] = [
+    { valor: 'proximos', rotulo: 'Próximos 60 dias' },
+    { valor: 'mes', rotulo: 'Este mês' },
+    ...anos.map((ano) => ({ valor: ano, rotulo: String(ano) })),
+    { valor: 'tudo', rotulo: 'Tudo' },
+  ];
+
   const hoje = useMemo(() => {
     const agora = new Date();
     return new Date(Date.UTC(agora.getUTCFullYear(), agora.getUTCMonth(), agora.getUTCDate(), 12));
@@ -142,27 +150,16 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
 
   const filtrados = useMemo(() => {
     const termo = busca.trim().toLowerCase();
-    const limiteProximos = new Date(hoje);
-    limiteProximos.setUTCDate(limiteProximos.getUTCDate() + 60);
+    const intervalo = intervaloDoPeriodo(periodo, hoje);
 
     return eventos.filter((evento) => {
-      const inicio = soData(evento.data);
-      const fim = evento.dataFim ? soData(evento.dataFim) : inicio;
-
       if (tipo !== 'todos' && evento.tipo !== tipo) return false;
       if (categoria !== 'todas' && evento.categoria !== categoria) return false;
       if (publico !== 'todos' && evento.publicoAlvo !== publico) return false;
       if (interesse === 'alunos' && evento.interessaAlunos === false) return false;
       if (interesse === 'professores' && evento.interessaProfessores === false) return false;
 
-      if (periodo === 'proximos') {
-        // "Próximos" inclui o que está em andamento (data final no futuro).
-        if (fim < hoje || inicio > limiteProximos) return false;
-      } else if (periodo === 'mes') {
-        if (inicio.getUTCMonth() !== hoje.getUTCMonth() || inicio.getUTCFullYear() !== hoje.getUTCFullYear()) return false;
-      } else if (periodo === 'ano') {
-        if (inicio.getUTCFullYear() !== hoje.getUTCFullYear()) return false;
-      }
+      if (!noIntervalo(evento, intervalo)) return false;
 
       if (soAcompanhados && !seguirTudo && !seguindo.has(evento.id)) return false;
 
@@ -178,8 +175,7 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
   const porMes = useMemo(() => {
     const mapa = new Map<string, EventoAgenda[]>();
     for (const evento of filtrados) {
-      const data = soData(evento.data);
-      const chave = `${data.getUTCFullYear()}-${data.getUTCMonth()}`;
+      const chave = chaveDoMes(evento.data);
       const lista = mapa.get(chave) ?? [];
       lista.push(evento);
       mapa.set(chave, lista);
@@ -282,7 +278,7 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
     if (publico !== 'todos') parametros.set('publico', publico);
     if (interesse === 'alunos') parametros.set('interesse', 'alunos');
     if (interesse === 'professores') parametros.set('interesse', 'professores');
-    if (periodo !== 'tudo') parametros.set('periodo', periodo);
+    if (periodo !== 'tudo') parametros.set('periodo', String(periodo));
     if (soAcompanhados && user) parametros.set('seguindo', '1');
     const query = parametros.toString();
     return `/api/events/ics${query ? `?${query}` : ''}`;
@@ -360,6 +356,27 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
 
       {/* ── Filtros ── */}
       <div className="rounded-2xl border border-gray-100 bg-white p-5">
+        {/* Um botão por ano com eventos: o calendário novo aparece sozinho. */}
+        <div role="group" aria-label="Escolher o período ou o ano do calendário" className="mb-4 flex flex-wrap items-center gap-2 border-b border-gray-100 pb-4">
+          <span className="mr-1 inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900">
+            <Calendar className="h-4 w-4 text-azul-eletrico" aria-hidden />
+            Ver calendário:
+          </span>
+          {periodos.map(({ valor, rotulo }) => (
+            <button
+              key={valor}
+              type="button"
+              onClick={() => setPeriodo(valor)}
+              aria-pressed={periodo === valor}
+              className={`rounded-xl px-4 py-2 text-sm font-semibold transition-all ${
+                periodo === valor ? 'bg-azul-eletrico text-white' : 'border border-gray-200 text-gray-700 hover:bg-gray-50'
+              }`}
+            >
+              {rotulo}
+            </button>
+          ))}
+        </div>
+
         <div className="mb-4 flex flex-wrap items-center gap-3">
           <div className="relative min-w-[220px] flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
@@ -381,13 +398,6 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
           <select value={publico} onChange={(e) => setPublico(e.target.value)} className="input-field max-w-[220px]" aria-label="Filtrar por público">
             <option value="todos">Todos os públicos</option>
             {publicos.map((p) => <option key={p} value={p}>{p}</option>)}
-          </select>
-
-          <select value={periodo} onChange={(e) => setPeriodo(e.target.value as Periodo)} className="input-field max-w-[190px]" aria-label="Filtrar por período">
-            <option value="proximos">Próximos 60 dias</option>
-            <option value="mes">Este mês</option>
-            <option value="ano">Este ano</option>
-            <option value="tudo">Todo o período</option>
           </select>
         </div>
 
@@ -531,7 +541,7 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
               <div key={chave}>
                 <div className="mb-5 flex items-center gap-3">
                   <div className="rounded-xl bg-hero-gradient px-4 py-2 text-sm font-bold text-white">
-                    {MESES[mes]} {ano}
+                    {MESES[mes - 1]} {ano}
                   </div>
                   <div className="h-px flex-1 bg-gray-200" />
                   <span className="text-xs text-gray-500">

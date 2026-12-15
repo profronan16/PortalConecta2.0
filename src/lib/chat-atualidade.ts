@@ -4,6 +4,7 @@
  *
  * Fica separado de `chat-context.ts` para ser testado sem banco.
  */
+import { chaveDoDiaBrasil } from '@/lib/datas';
 import { normalizarPergunta } from '@/lib/chat-policy';
 
 export const BASE_PUBLICA = (process.env.PUBLIC_SITE_URL || 'https://portal.ifcoding.com.br').replace(/\/+$/, '');
@@ -84,7 +85,8 @@ export function consultaDeAgenda(pergunta: string, anoAtual: number): { agenda: 
 }
 
 export function dataCivil(data: Date | null | undefined): string | null {
-  return data ? data.toISOString().slice(0, 10) : null;
+  // No fuso do Brasil: prazo gravado às 23:59 de Brasília já é o dia seguinte em UTC.
+  return data ? chaveDoDiaBrasil(data) : null;
 }
 
 /** Acrescenta ao texto os links dos documentos pedidos que o modelo não escreveu. */

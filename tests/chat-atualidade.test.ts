@@ -119,7 +119,7 @@ describe('agenda de 2026 em diante', () => {
     expect(consultaDeAgenda('quando é a matrícula?', 2026).termos).toContain('matricula');
   });
   it('consulta só eventos a partir de 2026 e informa o link da Agenda', async () => {
-    mock.prisma.evento.findMany.mockResolvedValue([{ titulo: 'Início do semestre', descricao: null, data: new Date('2026-02-09T00:00:00Z'), dataFim: null, tipo: 'LETIVO_INICIO_FIM', local: null, linkInscr: null, editalSlug: null, categoria: 'Calendário', publicoAlvo: 'Alunos' }]);
+    mock.prisma.evento.findMany.mockResolvedValue([{ titulo: 'Início do semestre', descricao: null, data: new Date('2026-02-09T15:00:00Z'), dataFim: null, tipo: 'LETIVO_INICIO_FIM', local: null, linkInscr: null, editalSlug: null, categoria: 'Calendário', publicoAlvo: 'Alunos' }]);
     const r = await buscarContextoChat('quando começa o semestre?');
     const where = JSON.stringify(mock.prisma.evento.findMany.mock.calls[0][0].where);
     expect(where).toMatch(/2026-/);
@@ -128,7 +128,7 @@ describe('agenda de 2026 em diante', () => {
     expect(r.fontes.some(f => f.tipo === 'agenda')).toBe(true);
   });
   it('sem evento futuro mostra os realizados e diz isso', async () => {
-    mock.prisma.evento.findMany.mockResolvedValueOnce([]).mockResolvedValueOnce([{ titulo: 'Recesso', descricao: null, data: new Date('2026-01-02T00:00:00Z'), dataFim: null, tipo: 'RECESSO', local: null, linkInscr: null, editalSlug: null, categoria: null, publicoAlvo: null }]);
+    mock.prisma.evento.findMany.mockResolvedValueOnce([]).mockResolvedValueOnce([{ titulo: 'Recesso', descricao: null, data: new Date('2026-01-02T15:00:00Z'), dataFim: null, tipo: 'RECESSO', local: null, linkInscr: null, editalSlug: null, categoria: null, publicoAlvo: null }]);
     const r = await buscarContextoChat('quais os próximos eventos da agenda?');
     expect(r.contexto).toContain('já realizados');
   });

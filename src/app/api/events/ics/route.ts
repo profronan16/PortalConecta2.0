@@ -3,6 +3,8 @@ import { prisma } from '@/lib/prisma';
 import { gerarICS } from '@/lib/evento-helpers';
 import { getVerifiedServerSession } from '@/lib/session';
 import { idsAcompanhados } from '@/actions/agenda';
+import { intervaloDoPeriodo, lerPeriodo } from '@/lib/agenda-periodo';
+import { chaveDoDiaBrasil, fimDoDiaBrasil, inicioDoDiaBrasil } from '@/lib/datas';
 
 /**
  * Exportação da agenda em .ics (Google Agenda, Apple Calendário, Outlook...).
@@ -14,7 +16,7 @@ import { idsAcompanhados } from '@/actions/agenda';
  *   ?categoria=Feriado...   categoria do calendário importado
  *   ?publico=Alunos         público-alvo
  *   ?interesse=alunos       só o que interessa a alunos (ou a professores)
- *   ?periodo=proximos|mes|ano
+ *   ?periodo=proximos|mes|ano|2027   (um ano qualquer, com 4 dígitos)
  *   ?seguindo=1             só o que o estudante logado acompanha (ou tudo, se
  *                           ele marcou "acompanhar o calendário inteiro")
  *
@@ -27,7 +29,7 @@ export async function GET(request: Request) {
   const categoria = searchParams.get('categoria');
   const publico = searchParams.get('publico');
   const interesse = searchParams.get('interesse');
-  const periodo = searchParams.get('periodo');
+  const periodo = lerPeriodo(searchParams.get('periodo'));
   const seguindo = searchParams.get('seguindo') === '1';
 
   const where: Record<string, unknown> = {};
@@ -38,11 +40,12 @@ export async function GET(request: Request) {
   if (interesse === 'alunos') where.interessaAlunos = { not: false };
   if (interesse === 'professores') where.interessaProfessores = { not: false };
 
-  if (periodo === 'mes' || periodo === 'ano') {
-    const agora = new Date();
-    const inicio = new Date(Date.UTC(agora.getUTCFullYear(), periodo === 'mes' ? agora.getUTCMonth() : 0, 1, 3));
-    const fim = new Date(Date.UTC(agora.getUTCFullYear(), periodo === 'mes' ? agora.getUTCMonth() + 1 : 12, 1, 3));
-    where.data = { gte: inicio, lt: fim };
+  const intervalo = intervaloDoPeriodo(periodo, new Date(`${chaveDoDiaBrasil()}T12:00:00Z`));
+  if (intervalo) {
+    // Mesma regra de `noIntervalo`: entra o evento com pelo menos um dia no período.
+    const de = inicioDoDiaBrasil(`${intervalo.de}T12:00:00Z`);
+    where.data = { lte: fimDoDiaBrasil(`${intervalo.ate}T12:00:00Z`) };
+    where.OR = [{ dataFim: { gte: de } }, { dataFim: null, data: { gte: de } }];
   }
 
   if (seguindo) {

@@ -4,6 +4,7 @@ import { AlertCircle, ArrowRight, Calendar } from 'lucide-react';
 import { PageHero } from '@/components/layout/PageHero';
 import { AgendaExplorer, type EventoAgenda } from '@/components/agenda/AgendaExplorer';
 import { getDaysUntil } from '@/lib/utils';
+import { diaDaAgenda } from '@/lib/agenda-periodo';
 import { prisma } from '@/lib/prisma';
 import { withCache } from '@/lib/cache';
 import type { Metadata } from 'next';
@@ -53,14 +54,14 @@ export default async function AgendaPage() {
     5 * 60 * 1000,
   );
 
-  // Datas atravessam a fronteira servidor → cliente como texto ISO (o cliente
-  // reconstrói ao meio-dia UTC, como o importador grava).
+  // Datas atravessam a fronteira servidor → cliente como texto ISO, já no dia
+  // do Brasil (ver `diaDaAgenda`).
   const paraOCliente: EventoAgenda[] = eventos.map((evento) => ({
     id: evento.id,
     titulo: evento.titulo,
     descricao: evento.descricao,
-    data: evento.data.toISOString(),
-    dataFim: evento.dataFim ? evento.dataFim.toISOString() : null,
+    data: diaDaAgenda(evento.data),
+    dataFim: evento.dataFim ? diaDaAgenda(evento.dataFim) : null,
     tipo: evento.tipo,
     local: evento.local,
     linkInscr: evento.linkInscr,

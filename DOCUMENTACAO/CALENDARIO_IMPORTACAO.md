@@ -110,7 +110,7 @@ existe). O script usa **o mesmo parser** da tela (`src/lib/agenda-import.ts`).
 
 | Ação | Como |
 |---|---|
-| Filtrar | busca por texto, tipo, categoria, público, "interessa a alunos/professores", período (próximos 60 dias, este mês, este ano, tudo) |
+| Filtrar | busca por texto, tipo, categoria, público, "interessa a alunos/professores", período (próximos 60 dias, este mês, **um ano** — um botão para cada ano com eventos — ou tudo) |
 | Acompanhar **um** evento | botão de sino no card do evento |
 | Acompanhar **todos de um filtro** | "Acompanhar os N deste filtro" (usa o filtro que está na tela) |
 | Acompanhar **o calendário inteiro** | botão no topo — vale também para o que for importado depois |
@@ -127,5 +127,5 @@ Guardado onde: eventos individuais em `Favorito` (`entidade = 'evento'`), o
 
 `/api/events/ics` aceita os mesmos filtros da tela:
 `?tipo=`, `?categoria=`, `?publico=`, `?interesse=alunos|professores`,
-`?periodo=proximos|mes|ano` e `?seguindo=1` (só o que o estudante logado
+`?periodo=proximos|mes|ano` (ou um ano: `?periodo=2027`) e `?seguindo=1` (só o que o estudante logado
 acompanha; sem login é ignorado).
