@@ -1,5 +1,5 @@
 /**
- * Período da agenda: "próximos 60 dias", "este mês", um ano ou tudo.
+ * Período da agenda ("próximos 60 dias", "este mês", um ano ou tudo) e busca por texto.
  *
  * A regra fica aqui porque a tela (`AgendaExplorer`) e a exportação
  * (`/api/events/ics`) precisam concordar: o arquivo sai igual ao que se vê.
@@ -70,6 +70,22 @@ export function intervaloDoPeriodo(periodo: Periodo, hoje: Date): Intervalo | nu
 export function noIntervalo(evento: Datas, intervalo: Intervalo | null): boolean {
   if (!intervalo) return true;
   return dia(evento.data) <= intervalo.ate && dia(evento.dataFim ?? evento.data) >= intervalo.de;
+}
+
+type Textos = Record<
+  'titulo' | 'descricao' | 'categoria' | 'subcategoria' | 'publicoAlvo' | 'nivel' | 'local',
+  string | null
+>;
+
+/** Busca por texto da agenda. Vazia não filtra. */
+export function casaComBusca(evento: Textos, busca: string | null): boolean {
+  const termo = (busca ?? '').trim().toLowerCase();
+  if (!termo) return true;
+  return [evento.titulo, evento.descricao, evento.categoria, evento.subcategoria, evento.publicoAlvo, evento.nivel, evento.local]
+    .map((texto) => texto ?? '')
+    .join(' ')
+    .toLowerCase()
+    .includes(termo);
 }
 
 /** AAAA-MM, com zero à esquerda para a ordem alfabética ser a do calendário. */

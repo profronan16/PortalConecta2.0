@@ -3,7 +3,7 @@ import { prisma } from '@/lib/prisma';
 import { gerarICS } from '@/lib/evento-helpers';
 import { getVerifiedServerSession } from '@/lib/session';
 import { idsAcompanhados } from '@/actions/agenda';
-import { intervaloDoPeriodo, lerPeriodo } from '@/lib/agenda-periodo';
+import { casaComBusca, intervaloDoPeriodo, lerPeriodo } from '@/lib/agenda-periodo';
 import { chaveDoDiaBrasil, fimDoDiaBrasil, inicioDoDiaBrasil } from '@/lib/datas';
 
 /**
@@ -17,6 +17,7 @@ import { chaveDoDiaBrasil, fimDoDiaBrasil, inicioDoDiaBrasil } from '@/lib/datas
  *   ?publico=Alunos         público-alvo
  *   ?interesse=alunos       só o que interessa a alunos (ou a professores)
  *   ?periodo=proximos|mes|ano|2027   (um ano qualquer, com 4 dígitos)
+ *   ?busca=matrícula        texto livre, a mesma busca da tela
  *   ?seguindo=1             só o que o estudante logado acompanha (ou tudo, se
  *                           ele marcou "acompanhar o calendário inteiro")
  *
@@ -30,6 +31,7 @@ export async function GET(request: Request) {
   const publico = searchParams.get('publico');
   const interesse = searchParams.get('interesse');
   const periodo = lerPeriodo(searchParams.get('periodo'));
+  const busca = searchParams.get('busca');
   const seguindo = searchParams.get('seguindo') === '1';
 
   const where: Record<string, unknown> = {};
@@ -81,10 +83,14 @@ export async function GET(request: Request) {
       data: true,
       dataFim: true,
       local: true,
+      categoria: true,
+      subcategoria: true,
+      publicoAlvo: true,
+      nivel: true,
     },
   });
 
-  const ics = gerarICS(eventos);
+  const ics = gerarICS(eventos.filter((evento) => casaComBusca(evento, busca)));
 
   return new NextResponse(ics, {
     headers: {

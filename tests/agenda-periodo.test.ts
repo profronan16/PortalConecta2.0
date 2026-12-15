@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { anosDosEventos, chaveDoMes, diaDaAgenda, intervaloDoPeriodo, lerPeriodo, noIntervalo } from '@/lib/agenda-periodo';
+import { anosDosEventos, casaComBusca, chaveDoMes, diaDaAgenda, intervaloDoPeriodo, lerPeriodo, noIntervalo } from '@/lib/agenda-periodo';
 import { dataCivil } from '@/lib/chat-atualidade';
 
 const hoje = new Date('2026-12-15T12:00:00Z');
@@ -74,5 +74,23 @@ describe('dia mostrado na agenda', () => {
 
   it('prazo em 31/12 continua no ano certo', () => {
     expect(anosDosEventos([{ data: diaDaAgenda(new Date('2027-01-01T02:59:59Z')), dataFim: null }])).toEqual([2026]);
+  });
+});
+
+describe('busca por texto (tela e .ics)', () => {
+  const evento = {
+    titulo: 'REMATRÍCULA DOS ESTUDANTES', descricao: null, categoria: 'Prazo / edital / burocracia',
+    subcategoria: null, publicoAlvo: 'Alunos', nivel: 'Graduação', local: null,
+  };
+
+  it('procura em título, categoria, público e nível, sem diferenciar maiúsculas', () => {
+    expect(casaComBusca(evento, 'rematrícula')).toBe(true);
+    expect(casaComBusca(evento, '  GRADUAÇÃO ')).toBe(true);
+    expect(casaComBusca(evento, 'feriado')).toBe(false);
+  });
+
+  it('busca vazia não filtra', () => {
+    expect(casaComBusca(evento, '   ')).toBe(true);
+    expect(casaComBusca(evento, null)).toBe(true);
   });
 });

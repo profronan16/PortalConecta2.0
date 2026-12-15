@@ -127,5 +127,5 @@ Guardado onde: eventos individuais em `Favorito` (`entidade = 'evento'`), o
 
 `/api/events/ics` aceita os mesmos filtros da tela:
 `?tipo=`, `?categoria=`, `?publico=`, `?interesse=alunos|professores`,
-`?periodo=proximos|mes|ano` (ou um ano: `?periodo=2027`) e `?seguindo=1` (só o que o estudante logado
+`?periodo=proximos|mes|ano` (ou um ano: `?periodo=2027`), `?busca=` (texto livre) e `?seguindo=1` (só o que o estudante logado
 acompanha; sem login é ignorado).

@@ -11,7 +11,7 @@ import { MascoteInterativa } from '@/components/ifizinha/MascoteInterativa';
 import {
   alternarAcompanhamentoEvento, definirSeguirCalendarioInteiro, listarAcompanhamento, seguirEventos,
 } from '@/actions/agenda';
-import { anosDosEventos, chaveDoMes, intervaloDoPeriodo, noIntervalo, type Periodo } from '@/lib/agenda-periodo';
+import { anosDosEventos, casaComBusca, chaveDoMes, intervaloDoPeriodo, noIntervalo, type Periodo } from '@/lib/agenda-periodo';
 
 /**
  * Agenda pública: filtros e acompanhamento.
@@ -149,7 +149,6 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
   }, []);
 
   const filtrados = useMemo(() => {
-    const termo = busca.trim().toLowerCase();
     const intervalo = intervaloDoPeriodo(periodo, hoje);
 
     return eventos.filter((evento) => {
@@ -163,12 +162,7 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
 
       if (soAcompanhados && !seguirTudo && !seguindo.has(evento.id)) return false;
 
-      if (termo) {
-        const alvo = `${evento.titulo} ${evento.descricao ?? ''} ${evento.categoria ?? ''} ${evento.subcategoria ?? ''} ${evento.publicoAlvo ?? ''} ${evento.nivel ?? ''} ${evento.local ?? ''}`.toLowerCase();
-        if (!alvo.includes(termo)) return false;
-      }
-
-      return true;
+      return casaComBusca(evento, busca);
     });
   }, [eventos, tipo, categoria, publico, interesse, periodo, busca, soAcompanhados, seguindo, seguirTudo, hoje]);
 
@@ -279,10 +273,11 @@ export function AgendaExplorer({ eventos }: { eventos: EventoAgenda[] }) {
     if (interesse === 'alunos') parametros.set('interesse', 'alunos');
     if (interesse === 'professores') parametros.set('interesse', 'professores');
     if (periodo !== 'tudo') parametros.set('periodo', String(periodo));
+    if (busca.trim()) parametros.set('busca', busca.trim());
     if (soAcompanhados && user) parametros.set('seguindo', '1');
     const query = parametros.toString();
     return `/api/events/ics${query ? `?${query}` : ''}`;
-  }, [tipo, categoria, publico, interesse, periodo, soAcompanhados, user]);
+  }, [tipo, categoria, publico, interesse, periodo, busca, soAcompanhados, user]);
 
   return (
     <div className="space-y-6">
