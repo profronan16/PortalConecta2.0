@@ -8,6 +8,7 @@
  * 2028, o botão "2028" aparece sozinho.
  */
 
+import { contemTermo } from '@/lib/busca-filtros';
 import { chaveDoDiaBrasil } from '@/lib/datas';
 
 /** Um número é um ano (ex.: 2027). */
@@ -77,15 +78,13 @@ type Textos = Record<
   string | null
 >;
 
-/** Busca por texto da agenda. Vazia não filtra. */
+/** Busca por texto da agenda, sem diferenciar acentos nem maiúsculas. Vazia não filtra. */
 export function casaComBusca(evento: Textos, busca: string | null): boolean {
-  const termo = (busca ?? '').trim().toLowerCase();
-  if (!termo) return true;
-  return [evento.titulo, evento.descricao, evento.categoria, evento.subcategoria, evento.publicoAlvo, evento.nivel, evento.local]
+  if (!busca?.trim()) return true;
+  const texto = [evento.titulo, evento.descricao, evento.categoria, evento.subcategoria, evento.publicoAlvo, evento.nivel, evento.local]
     .map((texto) => texto ?? '')
-    .join(' ')
-    .toLowerCase()
-    .includes(termo);
+    .join(' ');
+  return contemTermo(texto, busca);
 }
 
 /** AAAA-MM, com zero à esquerda para a ordem alfabética ser a do calendário. */

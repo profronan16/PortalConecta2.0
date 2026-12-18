@@ -89,6 +89,12 @@ describe('busca por texto (tela e .ics)', () => {
     expect(casaComBusca(evento, 'feriado')).toBe(false);
   });
 
+  it('não diferencia acentos, nem no que foi digitado nem no evento', () => {
+    expect(casaComBusca(evento, 'rematricula')).toBe(true);
+    expect(casaComBusca(evento, 'Graduacao')).toBe(true);
+    expect(casaComBusca({ ...evento, titulo: 'Recuperacao' }, 'RECUPERAÇÃO')).toBe(true);
+  });
+
   it('busca vazia não filtra', () => {
     expect(casaComBusca(evento, '   ')).toBe(true);
     expect(casaComBusca(evento, null)).toBe(true);
