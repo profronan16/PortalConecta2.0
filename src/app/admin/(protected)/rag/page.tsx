@@ -13,6 +13,7 @@ import {
 } from '@/actions/rag';
 import { ConfirmDialog } from '@/components/ui/confirm-dialog';
 import { useMensagemErro } from '@/lib/use-mensagem-erro';
+import { algumContemTermo } from '@/lib/busca-filtros';
 
 type DocMetadata = { resumo?: string; categoria?: string; tags?: string[] };
 type ChunkMetadata = { qualidade?: 'ok' | 'curto'; tabela_reformatada?: string };
@@ -210,8 +211,7 @@ export default function AdminRagPage() {
   };
 
   const filtered = docs.filter((d) =>
-    d.titulo.toLowerCase().includes(search.toLowerCase()) ||
-    d.tipo.toLowerCase().includes(search.toLowerCase())
+    algumContemTermo([d.titulo, d.tipo], search)
   );
 
   // A base do campus tem ~3.270 documentos: renderizar todos de uma vez trava a

@@ -15,6 +15,7 @@ import { getStatusLabel, getStatusColor } from '@/lib/utils';
 import { useAuth } from '@/contexts/AuthContext';
 import { ConfirmDialog } from '@/components/ui/confirm-dialog';
 import { useMensagemErro } from '@/lib/use-mensagem-erro';
+import { algumContemTermo } from '@/lib/busca-filtros';
 
 type Projeto = Awaited<ReturnType<typeof listProjetos>>[number];
 
@@ -49,7 +50,7 @@ export default function AdminProjetosPage() {
 
   const filteredProjetos = useMemo(() => {
     return projetos.filter((p) => {
-      const matchNome = !searchNome || p.nome.toLowerCase().includes(searchNome.toLowerCase());
+      const matchNome = algumContemTermo([p.nome], searchNome);
       const matchTipo = !filterTipo || p.area === filterTipo;
       const matchStatus = !filterStatus || p.status === filterStatus;
       return matchNome && matchTipo && matchStatus;

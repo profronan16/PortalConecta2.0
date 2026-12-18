@@ -1,4 +1,5 @@
 import { prisma } from '@/lib/prisma';
+import { idsComTermo } from '@/lib/busca-banco';
 import {
   PROJETOS_PAGE_SIZE,
   PROJETO_CARD_SELECT,
@@ -78,7 +79,9 @@ export async function listProjetosPublicos(
   params: ProjetoFiltroParams,
 ): Promise<ProjetosPublicosResultado> {
   const page = params.page && params.page > 0 ? params.page : 1;
-  const where = buildProjetoWhere(params);
+  const q = params.q?.trim();
+  const idsDaBusca = q ? await idsComTermo('Projeto', ['nome', 'coordenador', 'area'], q) : [];
+  const where = buildProjetoWhere(params, idsDaBusca);
 
   const [total, itens, filtros, stats, destaques] = await Promise.all([
     prisma.projeto.count({ where }),

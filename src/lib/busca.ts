@@ -1,5 +1,6 @@
 import type { Prisma } from '@prisma/client';
 import { prisma } from '@/lib/prisma';
+import { idsComTermo } from '@/lib/busca-banco';
 import { formatDateShort, getStatusLabel } from '@/lib/utils';
 import {
   BUSCA_LIMITE_POR_TIPO,
@@ -88,43 +89,27 @@ export const POST_BUSCA_WHERE: Prisma.PostWhereInput = {
 };
 
 /** Campos de texto procurados em Projeto (nome, descrição, coordenador, área). */
-export function buildProjetoBuscaWhere(termo: string): Prisma.ProjetoWhereInput {
-  return {
-    ...PROJETO_BUSCA_WHERE,
-    OR: [
-      { nome: { contains: termo, mode: 'insensitive' } },
-      { descricao: { contains: termo, mode: 'insensitive' } },
-      { coordenador: { contains: termo, mode: 'insensitive' } },
-      { area: { contains: termo, mode: 'insensitive' } },
-    ],
-  };
+export async function buildProjetoBuscaWhere(termo: string): Promise<Prisma.ProjetoWhereInput> {
+  const ids = await idsComTermo('Projeto', ['nome', 'descricao', 'coordenador', 'area'], termo);
+  return { ...PROJETO_BUSCA_WHERE, id: { in: ids } };
 }
 
 /** Campos de texto procurados em Edital (título, resumo, número). */
-export function buildEditalBuscaWhere(termo: string): Prisma.EditalWhereInput {
-  return {
-    ...EDITAL_BUSCA_WHERE,
-    OR: [
-      { titulo: { contains: termo, mode: 'insensitive' } },
-      { resumo: { contains: termo, mode: 'insensitive' } },
-      { numero: { contains: termo, mode: 'insensitive' } },
-    ],
-  };
+export async function buildEditalBuscaWhere(termo: string): Promise<Prisma.EditalWhereInput> {
+  const ids = await idsComTermo('Edital', ['titulo', 'resumo', 'numero'], termo);
+  return { ...EDITAL_BUSCA_WHERE, id: { in: ids } };
 }
 
-/** Campos de texto procurados em Post (título, resumo, conteúdo). */
-export function buildPostBuscaWhere(termo: string): Prisma.PostWhereInput {
-  return {
-    ...POST_BUSCA_WHERE,
-    OR: [
-      { titulo: { contains: termo, mode: 'insensitive' } },
-      { resumo: { contains: termo, mode: 'insensitive' } },
-      // `conteudo` é HTML de rich text: o `contains` também casa com nome de
-      // tag (ex.: buscar "img"). É o preço de procurar dentro do texto sem uma
-      // coluna `tsvector` — que exigiria migração fora do escopo do 6.6.
-      { conteudo: { contains: termo, mode: 'insensitive' } },
-    ],
-  };
+/**
+ * Campos de texto procurados em Post (título, resumo, conteúdo).
+ *
+ * `conteudo` é HTML de rich text: a busca também casa com nome de tag (ex.:
+ * buscar "img"). É o preço de procurar dentro do texto sem uma coluna
+ * `tsvector` — que exigiria migração fora do escopo do 6.6.
+ */
+export async function buildPostBuscaWhere(termo: string): Promise<Prisma.PostWhereInput> {
+  const ids = await idsComTermo('Post', ['titulo', 'resumo', 'conteudo'], termo);
+  return { ...POST_BUSCA_WHERE, id: { in: ids } };
 }
 
 /** Junta partes de subtítulo ignorando vazios: `['', 'X']` -> `'X'`. */
@@ -134,7 +119,7 @@ function juntarSubtitulo(partes: Array<string | null | undefined>): string | nul
 }
 
 async function buscarProjetos(termo: string, limite: number): Promise<GrupoBusca> {
-  const where = buildProjetoBuscaWhere(termo);
+  const where = await buildProjetoBuscaWhere(termo);
 
   const [total, projetos] = await Promise.all([
     prisma.projeto.count({ where }),
@@ -165,7 +150,7 @@ async function buscarProjetos(termo: string, limite: number): Promise<GrupoBusca
 }
 
 async function buscarEditais(termo: string, limite: number): Promise<GrupoBusca> {
-  const where = buildEditalBuscaWhere(termo);
+  const where = await buildEditalBuscaWhere(termo);
 
   const [total, editais] = await Promise.all([
     prisma.edital.count({ where }),
@@ -200,7 +185,7 @@ async function buscarEditais(termo: string, limite: number): Promise<GrupoBusca>
 }
 
 async function buscarPosts(termo: string, limite: number): Promise<GrupoBusca> {
-  const where = buildPostBuscaWhere(termo);
+  const where = await buildPostBuscaWhere(termo);
 
   const [total, posts] = await Promise.all([
     prisma.post.count({ where }),

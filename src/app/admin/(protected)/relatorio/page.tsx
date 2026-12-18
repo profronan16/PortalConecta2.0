@@ -14,6 +14,7 @@ import { formatDateShort } from '@/lib/utils';
 import { Prisma } from '@prisma/client';
 import { useToast } from '@/components/ui/toast';
 import { mensagemAmigavel } from '@/lib/mensagens';
+import { algumContemTermo } from '@/lib/busca-filtros';
 
 type Projeto = Awaited<ReturnType<typeof listMyProjetos>>[number];
 type Inscricao = Prisma.InscricaoGetPayload<{}>;
@@ -103,9 +104,7 @@ export default function AdminRelatorioPage() {
 
   const filtered = inscricoes.filter((i) => {
     const matchesSearch =
-      i.nome_completo.toLowerCase().includes(search.toLowerCase()) ||
-      i.email.toLowerCase().includes(search.toLowerCase()) ||
-      i.protocolo.toLowerCase().includes(search.toLowerCase());
+      algumContemTermo([i.nome_completo, i.email, i.protocolo], search);
     const matchesStatus = statusFilter === 'todos' || i.status === statusFilter;
     return matchesSearch && matchesStatus;
   });

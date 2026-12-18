@@ -15,6 +15,7 @@
  */
 
 import { prisma } from '@/lib/prisma';
+import { idsComTermo } from '@/lib/busca-banco';
 import { rotuloCategoria } from '@/lib/fontes-resposta';
 
 /** Só documentos vindos do site institucional entram no índice público. */
@@ -125,7 +126,7 @@ export async function listarDocumentosDoIndice(
     where.metadata = { path: ['categoria'], equals: opcoes.categoria };
   }
   if (busca) {
-    where.titulo = { contains: busca, mode: 'insensitive' };
+    where.id = { in: await idsComTermo('documentos_kb', ['titulo'], busca) };
   }
 
   const [total, documentos] = await Promise.all([

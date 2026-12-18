@@ -91,12 +91,9 @@ function primeiro(valor: string | string[] | undefined): string {
  * Postgres não casa "horta  urbana" com "horta urbana"), remove os das pontas
  * e limita o tamanho.
  *
- * NÃO removemos acentos aqui de propósito: o banco guarda "Extensão",
- * "Ivaiporã", etc., e `mode: 'insensitive'` no Postgres cobre apenas caixa —
- * mandar "extensao" para a query devolveria zero resultados (a extensão
- * `unaccent` não é garantida no banco, mesmo motivo documentado em
- * `projetos-filtros.ts`). A comparação sem acento existe só para ordenar por
- * relevância (`contemTermo`), onde normalizamos os DOIS lados igualmente.
+ * Os acentos ficam: o termo volta para o campo de busca do jeito que foi
+ * digitado. Quem ignora acento é a comparação (`contemTermo` aqui,
+ * `idsComTermo` em `@/lib/busca-banco` para as consultas).
  */
 export function normalizarTermoBusca(valor: string | string[] | undefined): string {
   return primeiro(valor).replace(/\s+/g, ' ').trim().slice(0, BUSCA_MAX_TERMO).trim();
@@ -149,6 +146,15 @@ export function contemTermo(texto: string | null | undefined, termo: string): bo
   const alvo = termo.trim();
   if (!texto || !alvo) return false;
   return semAcento(texto).includes(semAcento(alvo));
+}
+
+/**
+ * Filtro de lista em tela: algum dos campos contém o termo? Campo de busca
+ * vazio não filtra nada (devolve `true`), ao contrário de `contemTermo`.
+ */
+export function algumContemTermo(campos: Array<string | null | undefined>, termo: string): boolean {
+  if (!termo.trim()) return true;
+  return campos.some((campo) => contemTermo(campo, termo));
 }
 
 /** 2 = casou no título; 1 = casou no subtítulo; 0 = casou só no corpo. */

@@ -1,6 +1,7 @@
 'use server';
 
 import { prisma } from '@/lib/prisma';
+import { idsComTermo } from '@/lib/busca-banco';
 import { slugify, translatePrismaError } from '@/lib/utils';
 import { MENSAGENS } from '@/lib/mensagens';
 import { enviarAtualizacaoStatus } from '@/lib/email';
@@ -935,12 +936,9 @@ export async function buscarEstudantesParaConvite(
       return { ok: false, error: `Digite pelo menos ${MINIMO_DA_BUSCA} letras do nome, e-mail ou matrícula.` };
     }
 
-    const contem = { contains: busca, mode: 'insensitive' as const };
+    const ids = await idsComTermo('User', ['name', 'suapNome', 'email', 'matricula'], busca);
     const usuarios = await prisma.user.findMany({
-      where: {
-        role: 'ESTUDANTE',
-        OR: [{ name: contem }, { suapNome: contem }, { email: contem }, { matricula: contem }],
-      },
+      where: { role: 'ESTUDANTE', id: { in: ids } },
       orderBy: { name: 'asc' },
       take: MAXIMO_DE_RESULTADOS,
       select: { id: true, name: true, suapNome: true, email: true, curso: true },

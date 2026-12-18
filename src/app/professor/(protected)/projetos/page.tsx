@@ -24,6 +24,7 @@ import { CamposDeApresentacaoDoProjeto } from '@/components/projetos/CamposDeApr
 import { EquipeEFinanciamentoDoProjeto } from '@/components/projetos/EquipeEFinanciamentoDoProjeto';
 import { estiloDaCapa } from '@/lib/projeto-midia';
 import { textoSimples } from '@/lib/texto';
+import { algumContemTermo } from '@/lib/busca-filtros';
 
 type Projeto = Awaited<ReturnType<typeof listMyProjetos>>[number];
 
@@ -69,8 +70,7 @@ export default function ProfessorProjetosPage() {
   useEffect(() => { load(); }, [user]);
 
   const filtered = projetos.filter((p) =>
-    p.nome.toLowerCase().includes(search.toLowerCase()) ||
-    p.area.toLowerCase().includes(search.toLowerCase())
+    algumContemTermo([p.nome, p.area], search)
   );
 
   const openEdit = (projeto: Projeto) => {

@@ -36,18 +36,16 @@ describe('buildProjetoWhere — filtro base de visibilidade', () => {
     });
   });
 
-  it('busca textual é case-insensitive em nome, coordenador e área', () => {
-    const where = buildProjetoWhere({ q: '  Maria  ' });
+  it('com busca, restringe aos ids encontrados', () => {
+    expect(buildProjetoWhere({ q: 'Maria' }, ['p1']).id).toEqual({ in: ['p1'] });
+  });
 
-    expect(where.OR).toEqual([
-      { nome: { contains: 'Maria', mode: 'insensitive' } },
-      { coordenador: { contains: 'Maria', mode: 'insensitive' } },
-      { area: { contains: 'Maria', mode: 'insensitive' } },
-    ]);
+  it('com busca e sem ids, não devolve nada (em vez de ignorar a busca)', () => {
+    expect(buildProjetoWhere({ q: 'Maria' }).id).toEqual({ in: [] });
   });
 
   it('ignora busca vazia/só espaços', () => {
-    expect(buildProjetoWhere({ q: '   ' }).OR).toBeUndefined();
+    expect(buildProjetoWhere({ q: '   ' }).id).toBeUndefined();
   });
 
   it('não muta a constante compartilhada do filtro público', () => {

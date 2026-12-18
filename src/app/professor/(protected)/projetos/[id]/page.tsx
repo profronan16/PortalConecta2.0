@@ -29,6 +29,7 @@ import { parsePerguntasExtra, resolverRespostasExtra } from '@/lib/formulario-ex
 import { AbrirInscricoesModal } from '@/components/ui/AbrirInscricoesModal';
 import { Prisma } from '@prisma/client';
 import { useToast } from '@/components/ui/toast';
+import { algumContemTermo } from '@/lib/busca-filtros';
 
 type Projeto = NonNullable<Awaited<ReturnType<typeof getProjetoDetalhes>>>;
 type Inscricao = Prisma.InscricaoGetPayload<{}>;
@@ -266,8 +267,7 @@ export default function ProfessorProjetoDetalhePage({ params }: { params: { id: 
 
   const filtered = inscricoes.filter((i) => {
     const matchesSearch =
-      i.nome_completo.toLowerCase().includes(search.toLowerCase()) ||
-      i.email.toLowerCase().includes(search.toLowerCase());
+      algumContemTermo([i.nome_completo, i.email], search);
     const matchesStatus = statusFilter === 'todos' || i.status === statusFilter;
     return matchesSearch && matchesStatus;
   });

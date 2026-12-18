@@ -83,20 +83,20 @@ export function normalizarParamsProjetos(
   };
 }
 
-/** Monta o `where` da listagem pública a partir dos filtros normalizados. */
-export function buildProjetoWhere(params: ProjetoFiltroParams): Prisma.ProjetoWhereInput {
+/**
+ * Monta o `where` da listagem pública a partir dos filtros normalizados.
+ *
+ * `idsDaBusca` são os projetos que casam com `params.q` (consulta em
+ * `@/lib/busca-banco`, que ignora acentos). Com busca e sem ids o resultado é
+ * vazio: melhor que listar tudo como se a busca não existisse.
+ */
+export function buildProjetoWhere(
+  params: ProjetoFiltroParams,
+  idsDaBusca: string[] = [],
+): Prisma.ProjetoWhereInput {
   const where: Prisma.ProjetoWhereInput = { ...PROJETO_PUBLICO_WHERE };
 
-  const q = params.q?.trim();
-  if (q) {
-    // `mode: 'insensitive'` cobre diferenças de caixa sem depender da extensão
-    // unaccent (que pode não estar instalada no banco).
-    where.OR = [
-      { nome: { contains: q, mode: 'insensitive' } },
-      { coordenador: { contains: q, mode: 'insensitive' } },
-      { area: { contains: q, mode: 'insensitive' } },
-    ];
-  }
+  if (params.q?.trim()) where.id = { in: idsDaBusca };
 
   if (params.area) where.area = params.area;
   if (params.status) where.status = params.status as Prisma.ProjetoWhereInput['status'];
